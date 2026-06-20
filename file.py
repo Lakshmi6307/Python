@@ -80,13 +80,24 @@
 #     print(num)
 
 
-def  fibonacci(n):
-    a,b = 0,1
-    for i in range(n):
-        print(a,end=" ")
-        a,b = b ,a+b
+# def  fibonacci(n):
+#     a,b = 0,1
+#     for i in range(n):
+#         print(a,end=" ")
+#         a,b = b ,a+b
 
-fibonacci(10)
+# fibonacci(10)
+
+try:
+    a=int(input("enter the number:"))
+    b=int(input("enter the number:"))
+    c = a/b
+except ZeroDivisionError:
+    print("cannot divide by zero")
+else:
+    print("the result is:",c)
+finally:
+    print("program execution completed")
 
 
 
